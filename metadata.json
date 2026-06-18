@@ -1,0 +1,6 @@
+{
+  "name": "Electrician And Plumber Works",
+  "description": "Professional 24/7 electrical and plumbing maintenance services. Experienced technicians for repairs, installations, water heaters, AC, painting, carpentry, and tiling with 4.9 rating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
